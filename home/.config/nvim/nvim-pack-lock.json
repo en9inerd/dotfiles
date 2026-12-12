@@ -14,7 +14,7 @@
       "version": "1.0.0 - 2.0.0"
     },
     "conform.nvim": {
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
+      "rev": "a4938f667f36de219b97becb363c6d2296150ef2",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "fidget.nvim": {
@@ -26,11 +26,11 @@
       "src": "https://github.com/rafamadriz/friendly-snippets"
     },
     "fzf-lua": {
-      "rev": "a3b5e6bebcc604d0286fffa1c4eb05b066a2a198",
+      "rev": "ab9617d6f61075aec53d648416d61aa9c0b1f8cf",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "gitsigns.nvim": {
-      "rev": "166c03131e6a3528f692dd89f37668d991f17baa",
+      "rev": "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "guess-indent.nvim": {
@@ -62,7 +62,7 @@
       "src": "https://github.com/windwp/nvim-autopairs"
     },
     "nvim-lspconfig": {
-      "rev": "afc974e6208c1f0f685fbf4f22eb0f8187b54b81",
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-surround": {
@@ -71,15 +71,15 @@
       "version": "4.0.0 - 5.0.0"
     },
     "oil.nvim": {
-      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
+      "rev": "a4f13bead0adbae0744ed8b9920144c9852e8a0f",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "render-markdown.nvim": {
-      "rev": "a67f826164c38c836fc6060f32b275c4c43317a7",
+      "rev": "d0eec75532054052517b493f70d9e804fb40a35c",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "tree-sitter-manager.nvim": {
-      "rev": "05c2328f1ffd84f1944f9ff9aeb0d5032c6e5c1e",
+      "rev": "81d83444d3ad56f613b70510a54313b44963a868",
       "src": "https://github.com/romus204/tree-sitter-manager.nvim",
       "version": "'main'"
     },
@@ -88,7 +88,7 @@
       "src": "https://github.com/tpope/vim-fugitive"
     },
     "vscode.nvim": {
-      "rev": "6439ed89d0e10193f07e92268a321d7c6f6e93ee",
+      "rev": "a2aee499c7276228956eee6313b60639ea37a741",
       "src": "https://github.com/Mofiqul/vscode.nvim"
     }
   }
