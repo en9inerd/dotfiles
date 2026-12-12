@@ -2,6 +2,12 @@ local M = {}
 
 function M.setup()
   vim.pack.add { 'https://github.com/Mofiqul/vscode.nvim' }
+  require('vscode').setup {
+    group_overrides = {
+      ['@variable'] = { fg = '#9CDCFE' },
+    },
+  }
+  require('vscode').load 'dark'
 
   -- Load the colorscheme here.
   -- Like many other themes, this one has different styles, and you could load
