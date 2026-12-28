@@ -158,13 +158,9 @@ function M.setup()
         -- client.server_capabilities.documentSymbolProvider = false
       end,
     },
-    somesass_ls = {},
-    cssls = {
-      filetypes = { 'css' },
+    somesass_ls = {
+      filetypes = { 'css', 'scss', 'sass' },
     },
-    -- css_variables = {},
-    -- html = {},
-
     lua_ls = {
       -- cmd = { ... },
       -- filetypes = { ... },
